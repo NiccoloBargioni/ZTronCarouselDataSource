@@ -10,7 +10,7 @@ public func makeRexInfernusEasterEggTools() -> SerializableToolsRouter {
             position: 0,
             assetsImageName: "bo7.ri.easter.egg.veytharions.riddle.icon",
             isSolver: true,
-            galleryRouter: nil
+            galleryRouter: makeVeytharionsRiddle()
         ),
         at: ["veytharion's riddle"]
     )
