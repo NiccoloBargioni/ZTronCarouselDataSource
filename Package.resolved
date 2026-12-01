@@ -1,5 +1,5 @@
 {
-  "originHash" : "384d423662af1c4241996fccbae6feb7d21ee41fa602eef97a25dbd63aa42f9d",
+  "originHash" : "95038a02afb5fae365c3c863afcd4b107a35273ddf2c14cc4183cd5c124627b9",
   "pins" : [
     {
       "identity" : "sqlite.swift",
@@ -62,6 +62,15 @@
       "state" : {
         "branch" : "main",
         "revision" : "e0bc2907a8b456799b81dbd29e00f91e957d4e82"
+      }
+    },
+    {
+      "identity" : "ztronsqliteswift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/NiccoloBargioni/ZTronSQLiteSwift",
+      "state" : {
+        "branch" : "main",
+        "revision" : "7823129374ba7305b910503ad40d9c371f9644e5"
       }
     }
   ],

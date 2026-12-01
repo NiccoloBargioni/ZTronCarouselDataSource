@@ -30,7 +30,7 @@ let package = Package(
             url: "https://github.com/NiccoloBargioni/ZTronRouter", branch: "main"
         ),
         .package(
-            url: "https://github.com/stephencelis/SQLite.swift.git", from: "0.15.3"
+            url: "https://github.com/NiccoloBargioni/ZTronSQLiteSwift", branch: "main"
         ),
     ],
     targets: [
@@ -43,7 +43,7 @@ let package = Package(
                 .product(name: "ZTronDataModel", package: "ZTronDataModel"),
                 .product(name: "ZTronSerializable", package: "ZTronSerializable"),
                 .product(name: "ZTronRouter", package: "ZTronRouter"),
-                .product(name: "SQLite", package: "SQLite.swift"),
+                .product(name: "SQLite", package: "ZTronSQLiteSwift"),
             ],
             swiftSettings: [
                 .enableExperimentalFeature("StrictConcurrency=complete")
@@ -55,7 +55,7 @@ let package = Package(
                 "ZTronCarouselDataSource",
                 .product(name: "ZTronDataModel", package: "ZTronDataModel"),
                 .product(name: "ZTronSerializable", package: "ZTronSerializable"),
-                .product(name: "SQLite", package: "SQLite.swift"),
+                .product(name: "SQLite", package: "ZTronSQLiteSwift"),
             ]
         ),
     ]
